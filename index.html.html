@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto Ganhando o Mundo</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0; padding: 0;
+  background-color: #f4f4f9; color: #333;
+}
+header {
+  background-color: #00509e; color: white;
+  padding: 25px 10px; text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+header h1 { margin: 0; font-size: 2rem; }
+header p { font-size: 1.1rem; margin-top: 5px; }
+nav {
+  display: flex; justify-content: center;
+  background-color: #0072ce; flex-wrap: wrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+nav button {
+  background: none; border: none; color: white;
+  padding: 15px 25px; cursor: pointer;
+  font-size: 16px; transition: 0.3s;
+}
+nav button:hover { background-color: #00509e; }
+.content { padding: 25px 20px; max-width: 1100px; margin: auto; }
+h2 { color: #00509e; display: flex; align-items: center; gap: 10px; }
+h2 img { width: 35px; height: auto; }
+.accordion {
+  background-color: #e2e2e2; color: #444; cursor: pointer;
+  padding: 15px 20px; width: 100%; border: none;
+  text-align: left; outline: none; font-size: 16px;
+  border-radius: 10px; margin-top: 10px;
+  transition: 0.3s; box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.accordion:hover { background-color: #d0d0d0; }
+.accordion.active { background-color: #c0c0c0; }
+.panel {
+  max-height: 0; overflow: hidden;
+  transition: max-height 0.4s ease;
+  background-color: white;
+  border-radius: 10px; margin-top: 5px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  padding: 0 20px;
+}
+.panel p { margin: 15px 0; }
+.panel img { max-width: 100%; border-radius: 8px; margin: 10px 0; }
+footer { text-align: center; padding: 20px;
+  background-color: #00509e; color: white;
+  margin-top: 20px; box-shadow: 0 -4px 8px rgba(0,0,0,0.2);
+}
+@media (max-width: 600px) {
+  nav button { padding: 10px; font-size: 14px; }
+  h2 { font-size: 1.4rem; }
+}
+/* Cores específicas por seção */
+#nova-zelandia h2 { color: #2E8B57; }
+#canada h2 { color: #CC0000; }
+#comparativa h2 { color: #FF8C00; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Projeto Ganhando o Mundo</h1>
+  <p>Intercâmbio internacional para estudantes e professores do Paraná</p>
+</header>
+
+<nav>
+  <button onclick="showSection('home')">Home</button>
+  <button onclick="showSection('nova-zelandia')">Nova Zelândia 🇳🇿</button>
+  <button onclick="showSection('canada')">Canadá 🇨🇦</button>
+  <button onclick="showSection('comparativa')">Comparativa / Temas Gerais</button>
+</nav>
+
+<!-- HOME -->
+<div class="content" id="home">
+  <h2>Bem-vindo ao Projeto Ganhando o Mundo</h2>
+  <p>O Programa Ganhando o Mundo oferece intercâmbio internacional para estudantes da rede pública estadual do Paraná e oportunidades culturais para professores e pedagogos.</p>
+  <p>Alunos viajam para países como Inglaterra, Estados Unidos, Canadá, Austrália e Nova Zelândia para estudar, aprender uma segunda língua e vivenciar a cultura local, com todas as despesas pagas.</p>
+  <h3>Alunos participantes do Colégio Estadual Presidente Kennedy:</h3>
+  <p><strong>Edição 2025:</strong> Ana Gabriela (Nova Zelândia), Pedro Henrique (Canadá), Júlia Gabriele (Canadá)</p>
+  <p><strong>Edição 2026:</strong> John, Heloísa, Vitória</p>
+</div>
+
+<!-- NOVA ZELÂNDIA -->
+<div class="content" id="nova-zelandia" style="display:none;">
+<h2><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/1200px-Flag_of_New_Zealand.svg.png"alt="NZ"> Nova Zelândia</h2>
+
+<button class="accordion"><span><i class="fa-solid fa-plane-departure"></i> Programa Ganhando o Mundo</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>Seleção baseada em mérito acadêmico, preparação com cursos de inglês, intercâmbio de 6 meses, todas as despesas cobertas.</p>
+<img src="https://www.seti.pr.gov.br/sites/default/arquivos_restritos/files/imagem/2024-08/dsc02016.jpg" alt="Estudantes Nova Zelândia">
+</div>
+
+<button class="accordion"><span><i class="fa-solid fa-soldier"></i> Primeira Guerra Mundial</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>A Nova Zelândia participou como colônia britânica. Tropas enviadas para Samoa Alemã, Gallipoli e Frente Ocidental. Perdas humanas: 18 mil mortos e 40 mil feridos. Anzac Day celebrado em 25 de abril.</p>
+<img src="https://mediaim.expedia.com/localexpert/376864/9b86d890-6d89-46a6-bfae-cbec5417500a.jpg" alt="Gallipoli Memorial">
+</div>
+
+<button class="accordion"><span><i class="fa-solid fa-masks-theater"></i> Cultura e Tradições</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>A cultura inclui o povo Māori, esportes ao ar livre, rugby, e festivais de arte e música.</p>
+<img src="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202411/haka-how-a-mori-tradition-became-new-zealands-cultural-icon-151951658-16x9_0.jpg?VersionId=bmHriKeXDZDBqPACAQ9MrYRd4uBxEAo_&size=690:388" alt="Haka">
+</div>
+
+<button class="accordion"><span><i class="fa-solid fa-graduation-cap"></i> Educação</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>Educação moderna com enfoque em inglês e ciências, escolas públicas bem estruturadas e universidades renomadas.</p>
+<img src="https://cdn.wisemove.co.nz/image/blog/a9baa9b8433d6267103029c15280bf5c.webp" alt="Universidade Nova Zelândia">
+</div>
+</div>
+
+<!-- CANADÁ -->
+<div class="content" id="canada" style="display:none;">
+<h2><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Canada.svg" alt="CA"> Canadá</h2>
+
+<button class="accordion"><span><i class="fa-solid fa-money-bill-wave"></i> Economia</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>Moeda: Dólar canadense (CAD). Salário mínimo federal: CAD 17,75/h. Média salarial anual: CAD 62.660. Salários de professores: CAD 49/h ou ~CAD 78.118/ano. Médicos: média CAD 147.969/ano.</p>
+<img src="https://freedomdestinations.co.uk/wp-content/uploads/Toronto_Skyline-at-Dusk.jpg" alt="Toronto">
+</div>
+
+<button class="accordion"><span><i class="fa-solid fa-graduation-cap"></i> Educação</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>Alta qualidade, diversidade cultural, ensino bilíngue (inglês e francês), universidades renomadas.</p>
+<img src="https://media.timeout.com/images/106320383/750/422/image.jpg" alt="Universidade McGill">
+</div>
+
+<button class="accordion"><span><i class="fa-solid fa-history"></i> História</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>Influência francesa e britânica. Revolução Francesa influenciou Quebec. Canadá tornou-se independente gradualmente e mantém monarquia constitucional.</p>
+<img src="https://lp-cms-production.imgix.net/2024-11/500pxRF69947955.jpg?auto=format,compress&q=72&w=1440&h=810&fit=crop" alt="Quebec">
+</div>
+
+<button class="accordion"><span><i class="fa-solid fa-landmark"></i> Política</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>Monarquia parlamentarista: Rainha do Canadá representada pelo Governador Geral. Sistema federalista com províncias autônomas.</p>
+<img src="https://imgmd.net/images/v1/guia/1589741/parliament-hill.jpg" alt="Parliament Hill">
+</div>
+</div>
+
+<!-- COMPARATIVA -->
+<div class="content" id="comparativa" style="display:none;">
+<h2><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_%28Pantone%29.svg/500px-Flag_of_Canada_%28Pantone%29.svg.png" alt="Comparativa"> Temas Comparativos / Gerais</h2>
+
+<button class="accordion"><span><i class="fa-solid fa-flag"></i> Política: França e Canadá</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>França: República semipresidencialista. Canadá: Monarquia parlamentarista. Ambos equilibram tradição e democracia moderna.</p>
+<img src="https://thumbs.dreamstime.com/b/varanda-e-entrada-principal-do-pal%C3%A1cio-de-elysee-resid%C3%AAncia-oficial-presidente-franc%C3%AAs-em-paris-sob-uma-v%C3%ADvida-azul-da-fran%C3%A7a-330362095.jpg" alt="França">
+<img src="https://media.istockphoto.com/id/97856674/photo/parliament-of-canada-in-winter.jpg?s=612x612&w=0&k=20&c=QiBPdy0lcnxH9hHvdKC4JtpU_DYSxF3WM_48j2cSkyU=" alt="Canadá">
+</div>
+
+<button class="accordion"><span><i class="fa-solid fa-book-open"></i> Cultura e Educação</span><i class="fa-solid fa-chevron-down"></i></button>
+<div class="panel">
+<p>Ambos países valorizam educação e cultura, mas abordagens diferem: França foca no ensino clássico, Canadá na diversidade e bilinguismo.</p>
+<img src="https://s3.sa-east-1.amazonaws.com/optima-intercambio/artigos/museu-do-louvre-paris-frances-intercambio-exterior.jpg" alt="Louvre">
+</div>
+</div>
+
+<footer>
+<p>Projeto Ganhando o Mundo – Colégio Estadual Presidente Kennedy</p>
+</footer>
+
+<script>
+function showSection(sectionId) {
+  const sections = document.querySelectorAll('.content');
+  sections.forEach(sec => sec.style.display = 'none');
+  document.getElementById(sectionId).style.display = 'block';
+  window.scrollTo(0,0);
+}
+
+const accordions = document.getElementsByClassName("accordion");
+for (let i = 0; i < accordions.length; i++) {
+  accordions[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    const panel = this.nextElementSibling;
+    if (panel.style.maxHeight){
+      panel.style.maxHeight = null;
+      this.querySelector(".fa-chevron-down").style.transform = "rotate(0deg)";
+    } else {
+      panel.style.maxHeight = panel.scrollHeight + "px";
+      this.querySelector(".fa-chevron-down").style.transform = "rotate(180deg)";
+    } 
+  });
+}
+</script>
+
+</body>
+</html>
